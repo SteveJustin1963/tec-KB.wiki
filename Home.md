@@ -8,7 +8,7 @@ Welcome to the tec-KB wiki!
 
 ## Observe and Question 
 * review current tec-1 kb design and its code in various roms
-* review FB group change to the code and key positions, eg BG
+* review FB group chats, eg changed code reflect new key positions, eg BG
 * can the current kb be expanded with little additional parts ?
 * can a mini qwerty layout be achieved
 * can another kb project be ported to the tec-1?
