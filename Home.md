@@ -3,7 +3,8 @@ Welcome to the tec-KB wiki!
 ## Abstract
 
 ## Introduction 
-
+the tec-1 enjoys a proud frugal kb that achieves a lot with so little. the fact that its home hacked and often falling apart with its dirty key tops adds to its retro patina appeal. any use of weird key switches and cheap plastic shapes all the better. 
+ 
 ## Literature Review
 
 ## Observe and Question 
@@ -46,3 +47,5 @@ https://hackaday.com/2019/04/23/reaction-video-build-your-own-custom-fortnite-co
 
  
  
+
+
