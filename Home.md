@@ -7,6 +7,13 @@ Welcome to the tec-KB wiki!
 ## Literature Review
 
 ## Observe and Question 
+* review current tec-1 kb design and its code in various roms
+* review FB group change to the code and key positions, eg BG
+* can the current kb be expanded with little additional parts ?
+* can a mini qwerty layout be achieved
+* can another kb project be ported to the tec-1?
+* in issue 15, "The LCD will be supported further in issue 16 and if all goes well, we will have a cheap, full alpha-numeric keyboard with supporting software". Colin Mitchell <talking@tpg.com.au> to me "I can't remember what they were going to use, 15 years ago. You can [now] buy a keyboard for $12.00"
+* look at a ps/2 or usb kb, its cheaper to buy kb than make one.
 
 ## Theory - Testable
 
