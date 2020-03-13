@@ -3,18 +3,19 @@ Welcome to the tec-KB wiki!
 ## Abstract
 
 ## Introduction 
-the tec-1 enjoys a proud frugal kb that achieves a lot with so little. the fact that its home hacked and often falling apart with its dirty key tops adds to its retro patina appeal. any use of weird key switches and cheap plastic shapes all the better. 
+the tec-1 enjoys a proud frugal kb that achieves a lot with so little. The fact that its home hacked and often falling apart with its dirty key tops adds to its retro patina appeal. any use of weird key switches and cheap plastic shapes all the better. 
  
 ## Literature Review
 
 ## Observe and Question 
 * review current tec-1 kb design and its code in various roms
 * review FB group chats, eg changed code reflect new key positions, eg BG
-* can the current kb be expanded with little additional parts ?
+* rearrange and or expand the current kb with little additional parts ?
 * can a mini qwerty layout be achieved
 * can another kb project be ported to the tec-1?
 * in issue 15, "The LCD will be supported further in issue 16 and if all goes well, we will have a cheap, full alpha-numeric keyboard with supporting software". Colin Mitchell <talking@tpg.com.au> to me "I can't remember what they were going to use, 15 years ago. You can [now] buy a keyboard for $12.00"
-* look at a ps/2 or usb kb, its cheaper to buy kb than make one.
+* look at a ps/2, usb, bluetooth  kb, it's cheaper to buy kb than make one.
+* 
 
 ## Theory - Testable
 
@@ -47,5 +48,6 @@ https://hackaday.com/2019/04/23/reaction-video-build-your-own-custom-fortnite-co
 
  
  
+
 
 
