@@ -46,7 +46,7 @@ https://hackaday.com/2019/04/23/reaction-video-build-your-own-custom-fortnite-co
 https://github.com/SteveJustin1963/tec-TOUCH
 
 74C923 alternatives 
-"Ken Stone Just scan them with an 8 bit input and 8 bit output latch. You are already scanning the 7seg display. there is the output scan already done for you. You will notice there is a header at the bottom of the 1E labeled Scan 7-0. That is there for this exact reason."
+"Ken Stone; Just scan them with an 8 bit input and 8 bit output latch. You are already scanning the 7seg display. there is the output scan already done for you. You will notice there is a header at the bottom of the 1E labeled Scan 7-0. That is there for this exact reason."
 
 
  
