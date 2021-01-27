@@ -1,8 +1,7 @@
 ## Journal
-get Q10 Blackberry kb
-get bbq10kbd_breakout pcb
-
-design cct expansion for 74c928
+* get Q10 Blackberry kb
+* get bbq10kbd_breakout pcb
+* design cct expansion for 74c928
 
 
 
