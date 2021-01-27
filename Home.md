@@ -1,7 +1,3 @@
-## Journal
-* get Q10 Blackberry kb
-* get bbq10kbd_breakout pcb
-* design cct expansion for 74c928
 
 
 
@@ -27,8 +23,10 @@ Try the Q10
 ## Method 
 design additonal circuit, build a mini interface for the Q10, hack some new code
 
-## Test Journal
-https://github.com/SteveJustin1963/tec-KB/wiki
+## Journal
+* get Q10 Blackberry kb
+* get bbq10kbd_breakout pcb
+* design cct expansion for 74c928
 
 
 ## Report, figures, tables
