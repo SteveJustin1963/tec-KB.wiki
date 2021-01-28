@@ -27,6 +27,7 @@ design additonal circuit, build a mini interface for the Q10, hack some new code
 * get Q10 Blackberry kb
 * get bbq10kbd_breakout pcb
 * design cct expansion for 74c928
+  * https://easyeda.com/editor#id=f7c6e0caf9ca4567a0e26ea7a1748cf3
 
 
 ## Report, figures, tables
