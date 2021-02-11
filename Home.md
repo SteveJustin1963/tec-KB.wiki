@@ -76,7 +76,7 @@ https://github.com/SteveJustin1963/tec-TOUCH
 * ps2 kb port
 * measure and graph force map for different key types and comment on its tactile feel
 
-
+* 74C923 as a serial port https://github.com/SteveJustin1963/tec-BIT-BANG
 
  
  
