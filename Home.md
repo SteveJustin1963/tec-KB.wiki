@@ -1,8 +1,3 @@
-
-
-
-
-
 ## Literature Review
 
 
@@ -13,7 +8,7 @@
 * rearrange and or expand the current kb with a few additional parts
 * can another kb project be ported to the tec-1?
 * can the mini qwerty layout be used such as the Blackberry Q10 ?
-
+* what if no more 74c923 chip?
 
 ## Theory - Testable
 Try the Q10
