@@ -78,7 +78,7 @@ https://github.com/SteveJustin1963/tec-TOUCH
 
 * 74C923 as a serial port https://github.com/SteveJustin1963/tec-BIT-BANG
 
- 
+* Craig Hearts "74c923 based on a Leostick". https://github.com/tec1group/Arduino74c923
  
 
 
