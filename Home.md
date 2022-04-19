@@ -1,28 +1,3 @@
-## Literature Review
-
-
-Try the Q10
-
-
-design additonal circuit, build a mini interface for the Q10, hack some new code
-
-## Journal
-* get Q10 Blackberry kb
-* get bbq10kbd_breakout pcb
-* design cct expansion for 74c928
-  * https://easyeda.com/editor#id=f7c6e0caf9ca4567a0e26ea7a1748cf3
-
-
-## Report, figures, tables
-
-## Results
-
-## Discuss objectively, scientific significance 
-
-## Conclusion 
-
-## Acknowledgements
- 
 
 ## References
 https://www.tindie.com/products/arturo182/bb-q10-keyboard-pmod/?fbclid=IwAR1t-W0DrUagAI4YKQwu2w6RRxsA_6cYkzKNg-HH21vqRzOpqBbhDFmOmjw
