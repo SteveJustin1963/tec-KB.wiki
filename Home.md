@@ -1,21 +1,9 @@
 ## Literature Review
 
 
-## Observe and Question 
-* review current tec-1 kb design, code and operation
-* review FB group chats, eg changed code reflect new key positions 
-* http://www.keyboard-layout-editor.com/
-* rearrange and or expand the current kb with a few additional parts
-* can another kb project be ported to the tec-1?
-* can the mini qwerty layout be used such as the Blackberry Q10 ?
-* what if no more 74c923 chip?
-
-## Theory - Testable
 Try the Q10
 
-## Prediction
 
-## Method 
 design additonal circuit, build a mini interface for the Q10, hack some new code
 
 ## Journal
